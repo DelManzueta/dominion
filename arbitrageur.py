@@ -132,7 +132,7 @@ def main():
     parser.add_argument("--samples", type=int, default=1)
     parser.add_argument("--interval", type=float, default=5)
     parser.add_argument("--journal", help="Append one JSON record per observation")
-    for name, default in (("size", ".01"), ("coinbase-fee-bps", "60"), ("gemini-fee-bps", "40"),
+    for name, default in (("size", ".01"), ("coinbase-fee-bps", "90"), ("gemini-fee-bps", "120"),
                           ("execution-bps", "5"), ("rebalance-bps", "5")):
         parser.add_argument("--" + name, type=cli_decimal, default=Decimal(default))
     args = parser.parse_args()
